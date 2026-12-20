@@ -1,0 +1,221 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": [
+          "Moose",
+          "Moose Plush",
+          "Moose Plushie",
+          "moose_plush",
+          "moose_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/moose_plush"
+        }
+      },
+      {
+        "when": [
+          "Enderman",
+          "Enderman Plush",
+          "Enderman Plushie",
+          "enderman_plush",
+          "enderman_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enderman_plush"
+        }
+      },
+      {
+        "when": [
+          "Chicken",
+          "Chicken Plush",
+          "Chicken Plushie",
+          "chicken_plush",
+          "chicken_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/chicken_plush"
+        }
+      },
+      {
+        "when": [
+          "Frog",
+          "Frog Plush",
+          "Frog Plushie",
+          "frog_plush",
+          "frog_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/frog_plush"
+        }
+      },
+      {
+        "when": [
+          "Iron Golem",
+          "Golem Plush",
+          "Golem Plushie",
+          "iron_golem_plush",
+          "iron_golem_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_golem_plush"
+        }
+      },
+      {
+        "when": [
+          "Mooshroom",
+          "Mooshroom Plush",
+          "Mooshroom Plushie",
+          "mooshroom_plush",
+          "mooshroom_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/mooshroom_plush"
+        }
+      },
+      {
+        "when": [
+          "Fox",
+          "Fox Plush",
+          "Fox Plushie",
+          "fox_plush",
+          "fox_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/fox_plush"
+        }
+      },
+      {
+        "when": [
+          "Parrot",
+          "Parrot Plush",
+          "Parrot Plushie",
+          "parrot_plush",
+          "parrot_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/parrot_plush"
+        }
+      },
+      {
+        "when": [
+          "Slime",
+          "Slime Plush",
+          "Slime Plushie",
+          "slime_plush",
+          "slime_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/slime_plush"
+        }
+      },
+      {
+        "when": [
+          "Creeper",
+          "Creeper Plush",
+          "Creeper Plushie",
+          "creeper_plush",
+          "creeper_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/creeper_plush"
+        }
+      },
+      {
+        "when": [
+          "Sniffer",
+          "Sniffer Plush",
+          "Sniffer Plushie",
+          "sniffer_plush",
+          "sniffer_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/sniffer_plush"
+        }
+      },
+      {
+        "when": [
+          "Allay",
+          "Allay Plush",
+          "Allay Plushie",
+          "allay_plush",
+          "allay_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/allay_plush"
+        }
+      },
+      {
+        "when": [
+          "Dolphin",
+          "Dolphin Plush",
+          "Dolphin Plushie",
+          "dolphin_plush",
+          "dolphin_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/dolphin_plush"
+        }
+      },
+      {
+        "when": [
+          "Shulker",
+          "Shulker Plush",
+          "Shulker Plushie",
+          "shulker_plush",
+          "shulker_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/shulker_plush"
+        }
+      },
+      {
+        "when": [
+          "Pig",
+          "Pig Plush",
+          "Pig Plushie",
+          "pig_plush",
+          "pig_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/pig_plush"
+        }
+      },
+      {
+        "when": [
+          "Bee",
+          "Bee Plush",
+          "Bee Plushie",
+          "bee_plush",
+          "bee_plushie"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/bee_plush"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/carved_pumpkin"
+    }
+  }
+}

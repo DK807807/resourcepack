@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fire_coral",
+  "textures": {
+    "cross": "minecraft:block/dead_fire_coral"
+  }
+}

@@ -1,0 +1,26 @@
+{
+    "model":  {
+                  "entries":  [
+                                  {
+                                      "model":  {
+                                                    "model":  "uniquerelics:item/disc_20",
+                                                    "type":  "minecraft:model"
+                                                },
+                                      "threshold":  2020
+                                  },
+                                  {
+                                      "model":  {
+                                                    "model":  "uniquerelics:item/disc_22",
+                                                    "type":  "minecraft:model"
+                                                },
+                                      "threshold":  2022
+                                  }
+                              ],
+                  "property":  "minecraft:custom_model_data",
+                  "fallback":  {
+                                   "model":  "minecraft:item/music_disc_ward",
+                                   "type":  "minecraft:model"
+                               },
+                  "type":  "minecraft:range_dispatch"
+              }
+}

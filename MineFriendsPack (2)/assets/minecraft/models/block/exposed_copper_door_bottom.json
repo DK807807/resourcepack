@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_copper_door_bottom",
+  "textures": {
+    "texture": "minecraft:block/exposed_copper_door_bottom"
+  }
+}

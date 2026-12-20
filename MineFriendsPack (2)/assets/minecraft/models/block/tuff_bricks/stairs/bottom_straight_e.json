@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_bricks/stairs/bottom_straight_e",
+	"textures": {
+		"all": "block/tuff_bricks"
+	}
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop16",
+  "textures": {
+    "crop": "minecraft:block/wheat_stage7"
+  }
+}

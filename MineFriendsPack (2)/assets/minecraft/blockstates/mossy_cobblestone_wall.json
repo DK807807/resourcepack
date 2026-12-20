@@ -1,0 +1,114 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_post"
+      },
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_side"
+      },
+      "when": {
+        "north": "low"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_side",
+        "y": 90
+      },
+      "when": {
+        "east": "low"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_side",
+        "y": 180
+      },
+      "when": {
+        "south": "low"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_side",
+        "y": 270
+      },
+      "when": {
+        "west": "low"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_side_tall"
+      },
+      "when": {
+        "north": "tall"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_side_tall",
+        "y": 90
+      },
+      "when": {
+        "east": "tall"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_side_tall",
+        "y": 180
+      },
+      "when": {
+        "south": "tall"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_side_tall",
+        "y": 270
+      },
+      "when": {
+        "west": "tall"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "north": "low",
+            "south": "low",
+            "east": "low",
+            "west": "low",
+            "up": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_post_tip"
+      }
+    },
+	{
+      "when": {
+        "AND": [
+          {
+            "north": "tall",
+            "south": "tall",
+            "east": "tall",
+            "west": "tall",
+            "up": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/mossy_cobblestone/mossy_cobblestone_wall_post_tip_tall"
+      }
+    }
+  ]
+}

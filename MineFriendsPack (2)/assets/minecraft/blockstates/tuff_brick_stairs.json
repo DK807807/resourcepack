@@ -1,0 +1,1732 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_n"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_w"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_s"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_e"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_n"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_w"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_s"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "straight"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_e"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_n"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_sw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_w"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_se"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_s"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_ne"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_e"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_nw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_n"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_sw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_w"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_se"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_s"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_ne"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_e"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_nw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_n"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_se"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_w"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_ne"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_s"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_nw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_straight_e"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_sw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_n"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_se"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_w"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_ne"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_s"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_nw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_straight_e"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "inner_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_sw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_nw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_sw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_se"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_ne"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_nw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_sw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_se"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_left"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_ne"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_ne"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_nw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_sw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "top"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_cube_se"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_ne"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_nw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_sw"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/bottom_full"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "half": "bottom"
+          },
+          {
+            "shape": "outer_right"
+          }
+        ]
+      },
+      "apply": {
+        "model": "minecraft:block/tuff_bricks/stairs/top_cube_se"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop9",
+  "textures": {
+    "crop": "minecraft:block/potatoes_stage1"
+  }
+}

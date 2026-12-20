@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/birch/slab_model"
+    },
+    "type=double": {
+      "model": "minecraft:block/birch/planks_model"
+    },
+    "type=top": {
+      "model": "minecraft:block/birch/slab_top_model"
+    }
+  }
+}

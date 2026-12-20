@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_bricks/wall/post",
+	"textures": {
+		"wall": "block/sulfur_bricks"
+	}
+}

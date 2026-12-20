@@ -1,0 +1,141 @@
+{
+    "credit":  "Made with Blockbench",
+    "textures":  {
+                     "0":  "uniquerelics:item/hatclub/nh4_clown_nose_0",
+                     "particle":  "uniquerelics:item/hatclub/nh4_clown_nose_0"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      7,
+                                      7,
+                                      7
+                                  ],
+                         "to":  [
+                                    9,
+                                    9,
+                                    9
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                2,
+                                                                2
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               2,
+                                                               2,
+                                                               4
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                2,
+                                                                0,
+                                                                4,
+                                                                2
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               2,
+                                                               2,
+                                                               4,
+                                                               4
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             2,
+                                                             6,
+                                                             0,
+                                                             4
+                                                         ],
+                                                  "texture":  "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               6,
+                                                               0,
+                                                               4,
+                                                               2
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     }
+                 ],
+    "display":  {
+                    "firstperson_righthand":  {
+                                                  "translation":  [
+                                                                      0,
+                                                                      2.25,
+                                                                      0
+                                                                  ],
+                                                  "scale":  [
+                                                                2,
+                                                                2,
+                                                                1
+                                                            ]
+                                              },
+                    "firstperson_lefthand":  {
+                                                 "translation":  [
+                                                                     0,
+                                                                     2.25,
+                                                                     0
+                                                                 ],
+                                                 "scale":  [
+                                                               2,
+                                                               2,
+                                                               1
+                                                           ]
+                                             },
+                    "ground":  {
+                                   "scale":  [
+                                                 2,
+                                                 2,
+                                                 2
+                                             ]
+                               },
+                    "gui":  {
+                                "rotation":  [
+                                                 15.5,
+                                                 -27.25,
+                                                 0
+                                             ],
+                                "scale":  [
+                                              2,
+                                              2,
+                                              2
+                                          ]
+                            },
+                    "head":  {
+                                 "translation":  [
+                                                     0,
+                                                     -2,
+                                                     -8
+                                                 ],
+                                 "scale":  [
+                                               1.5,
+                                               1.5,
+                                               1.5
+                                           ]
+                             },
+                    "fixed":  {
+                                  "scale":  [
+                                                2,
+                                                2,
+                                                2
+                                            ]
+                              }
+                }
+}

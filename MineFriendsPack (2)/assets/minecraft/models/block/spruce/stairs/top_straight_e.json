@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/template_wood/stairs/top_straight_e",
+	"textures": {
+		"top": "minecraft:block/spruce_planks"
+	}
+}

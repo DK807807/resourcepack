@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/template_wood/stairs/bottom_cube_sw",
+	"textures": {
+		"top": "minecraft:block/pale_oak_planks"
+	}
+}

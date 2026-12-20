@@ -1,0 +1,29 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "#particle",
+		"edge": "#edge"
+	},
+	"elements": [
+		{
+			"from": [7, 15, 7],
+			"to": [9, 16, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 14, 7]},
+			"faces": {
+				"up": {"uv": [7, 7, 9, 9], "texture": "#edge"},
+				"down": {"uv": [7, 0, 8, 1], "texture": "#particle"}
+			}
+		},
+		{
+			"from": [7, 0, 7],
+			"to": [9, 1, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, -1, 7]},
+			"faces": {
+				"up": {"uv": [7, 15, 8, 16], "texture": "#particle"},
+				"down": {"uv": [7, 7, 9, 9], "texture": "#edge"}
+			}
+		}
+	]
+}

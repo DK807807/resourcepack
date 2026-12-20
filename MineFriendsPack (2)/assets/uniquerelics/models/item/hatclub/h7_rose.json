@@ -1,0 +1,6 @@
+{
+    "parent":  "uniquerelics:item/hatclub/h7_tinted_cross",
+    "textures":  {
+                     "cross":  "uniquerelics:item/hatclub/h7_rose"
+                 }
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_bricks/wall/side",
+	"textures": {
+		"wall": "block/deepslate_bricks"
+	}
+}

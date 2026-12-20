@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/nether_bricks/stairs/top_cube_sw",
+	"textures": {
+		"top": "block/red_nether_bricks"
+	}
+}

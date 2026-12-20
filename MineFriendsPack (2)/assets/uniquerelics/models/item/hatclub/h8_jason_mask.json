@@ -1,0 +1,6 @@
+{
+    "parent":  "uniquerelics:item/hatclub/h8__mask",
+    "textures":  {"particle": "#mask",
+                     "mask":  "uniquerelics:item/hatclub/h8_jason_mask"
+                 }
+}

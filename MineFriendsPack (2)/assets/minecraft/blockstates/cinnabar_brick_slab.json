@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/cinnabar_bricks/slab_model"
+    },
+    "type=double": {
+      "model": "minecraft:block/cinnabar_bricks/bricks_model"
+    },
+    "type=top": {
+      "model": "minecraft:block/cinnabar_bricks/slab_top_model"
+    }
+  }
+}

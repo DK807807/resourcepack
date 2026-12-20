@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_bricks/stairs/top_cube_ne",
+	"textures": {
+		"all": "block/cinnabar_bricks"
+	}
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/bricks/stairs/bottom_straight_w",
+	"textures": {
+		"top": "block/resin_bricks"
+	}
+}

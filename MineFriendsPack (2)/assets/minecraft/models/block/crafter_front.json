@@ -1,0 +1,49 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "block/block",
+	"textures": {
+		"particle": "block/crafter_north",
+		"north": "block/crafter_north"
+	},
+	"elements": [
+		{
+			"name": "base",
+			"from": [2, 3, 0],
+			"to": [14, 7, 1],
+			"faces": {
+				"north": {"uv": [2, 9, 14, 13], "texture": "#north", "cullface": "north"},
+				"up": {"uv": [2, 9, 14, 10], "rotation": 180, "texture": "#north", "cullface": "north"}
+			}
+		},
+		{
+			"name": "base",
+			"from": [3, 7, 0],
+			"to": [13, 8, 1],
+			"faces": {
+				"north": {"uv": [3, 8, 13, 9], "texture": "#north", "cullface": "north"},
+				"east": {"uv": [3, 8, 4, 9], "texture": "#north", "cullface": "north"},
+				"west": {"uv": [12, 8, 13, 9], "texture": "#north", "cullface": "north"},
+				"up": {"uv": [3, 8, 13, 9], "rotation": 180, "texture": "#north", "cullface": "north"}
+			}
+		},
+		{
+			"name": "base",
+			"from": [4, 8, 0],
+			"to": [12, 9, 1],
+			"faces": {
+				"north": {"uv": [4, 7, 12, 8], "texture": "#north", "cullface": "north"},
+				"east": {"uv": [4, 7, 5, 8], "texture": "#north", "cullface": "north"},
+				"west": {"uv": [11, 7, 12, 8], "texture": "#north", "cullface": "north"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "front",
+			"origin": [0, 0, -5],
+			"color": 0,
+			"children": [0, 1, 2]
+		}
+	]
+}

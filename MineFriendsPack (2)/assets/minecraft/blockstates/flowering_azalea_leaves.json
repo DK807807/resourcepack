@@ -1,0 +1,14 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/azalea_leaves"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/azalea_leaves_flowers"
+      }
+    }
+  ]
+}

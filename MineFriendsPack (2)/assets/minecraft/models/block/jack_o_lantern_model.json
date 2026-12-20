@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/carved_pumpkin_model",
+	"textures": {
+		"front": "block/jack_o_lantern"	
+	}
+}

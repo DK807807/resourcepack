@@ -1,0 +1,6 @@
+{
+    "parent":  "uniquerelics:item/hatclub/h7_western",
+    "textures":  {
+                     "hat":  "uniquerelics:item/hatclub/h7_white_western"
+                 }
+}

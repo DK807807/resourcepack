@@ -1,0 +1,19 @@
+{
+    "model":  {
+                  "entries":  [
+                                  {
+                                      "model":  {
+                                                    "model":  "uniquerelics:item/disc_13",
+                                                    "type":  "minecraft:model"
+                                                },
+                                      "threshold":  2013
+                                  }
+                              ],
+                  "property":  "minecraft:custom_model_data",
+                  "fallback":  {
+                                   "model":  "minecraft:item/music_disc_mellohi",
+                                   "type":  "minecraft:model"
+                               },
+                  "type":  "minecraft:range_dispatch"
+              }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_detector_rail_raised_ne",
+  "textures": {
+    "detector_rail": "minecraft:block/detector_rail",
+    "rail": "minecraft:block/rail"
+  }
+}

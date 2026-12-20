@@ -1,0 +1,26 @@
+{
+    "model":  {
+                  "entries":  [
+                                  {
+                                      "model":  {
+                                                    "model":  "uniquerelics:item/disc_11",
+                                                    "type":  "minecraft:model"
+                                                },
+                                      "threshold":  2011
+                                  },
+                                  {
+                                      "model":  {
+                                                    "model":  "uniquerelics:item/disc_15",
+                                                    "type":  "minecraft:model"
+                                                },
+                                      "threshold":  2015
+                                  }
+                              ],
+                  "property":  "minecraft:custom_model_data",
+                  "fallback":  {
+                                   "model":  "minecraft:item/music_disc_pigstep",
+                                   "type":  "minecraft:model"
+                               },
+                  "type":  "minecraft:range_dispatch"
+              }
+}

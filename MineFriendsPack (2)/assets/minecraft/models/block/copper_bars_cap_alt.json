@@ -1,0 +1,7 @@
+{
+  "credit": "Made by SkeletonKingIII",
+  "parent": "minecraft:block/template_bars_cap_alt",
+  "textures": {
+    "texture": "minecraft:block/copper_bars"
+  }
+}

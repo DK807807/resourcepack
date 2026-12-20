@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/bricks/bricks_model",
+	"textures": {
+		"all": "block/resin_bricks"
+	}
+}

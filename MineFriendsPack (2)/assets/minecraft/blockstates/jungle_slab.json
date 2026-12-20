@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/jungle/slab_model"
+    },
+    "type=double": {
+      "model": "minecraft:block/jungle/planks_model"
+    },
+    "type=top": {
+      "model": "minecraft:block/jungle/slab_top_model"
+    }
+  }
+}

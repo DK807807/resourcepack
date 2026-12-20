@@ -1,0 +1,7 @@
+{
+    "parent":  "uniquerelics:item/hatclub/h7_magical",
+    "textures":  {
+                     "hat":  "uniquerelics:item/hatclub/h7_black_magical",
+                     "particle":  "uniquerelics:item/hatclub/h7_black_magical"
+                 }
+}

@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_bricks/slab_top_model",
+	"textures": {
+		"all": "block/polished_blackstone_bricks"
+	}
+}

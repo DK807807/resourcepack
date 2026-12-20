@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_bricks/stairs/top_cube_se",
+	"textures": {
+		"all": "block/sulfur_bricks"
+	}
+}

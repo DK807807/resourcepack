@@ -1,0 +1,74 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "minecraft:block/wall_inventory",
+	"textures": {
+		"wall": "block/stone_bricks"
+	},
+	"elements": [
+		{
+			"name": "Full wall",
+			"from": [5, 0, 0],
+			"to": [11, 13, 16],
+			"faces": {
+				"north": {"uv": [5, 3, 11, 16], "texture": "#wall", "cullface": "north"},
+				"east": {"uv": [0, 3, 16, 16], "texture": "#wall"},
+				"south": {"uv": [5, 3, 11, 16], "texture": "#wall", "cullface": "south"},
+				"west": {"uv": [0, 3, 16, 16], "texture": "#wall"},
+				"down": {"uv": [5, 0, 11, 16], "texture": "#wall", "cullface": "down"}
+			}
+		},
+		{
+			"name": "Center post",
+			"from": [4, 0, 4],
+			"to": [12, 16, 12],
+			"faces": {
+				"north": {"uv": [4, 0, 12, 16], "texture": "#wall"},
+				"east": {"uv": [4, 0, 12, 16], "texture": "#wall"},
+				"south": {"uv": [4, 0, 12, 16], "texture": "#wall"},
+				"west": {"uv": [4, 0, 12, 16], "texture": "#wall"},
+				"down": {"uv": [4, 4, 12, 12], "texture": "#wall", "cullface": "down"}
+			}
+		},
+		{
+			"from": [5, 13, 0],
+			"to": [11, 13, 4],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7, 7.5]},
+			"faces": {
+				"up": {"uv": [5, 0, 11, 4], "texture": "#wall"}
+			}
+		},
+		{
+			"from": [5, 13, 12],
+			"to": [11, 13, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7, 8.5]},
+			"faces": {
+				"up": {"uv": [5, 0, 11, 4], "rotation": 180, "texture": "#wall"}
+			}
+		},
+		{
+			"from": [4, 16, 5],
+			"to": [11, 16, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 5]},
+			"faces": {
+				"up": {"uv": [8, 0, 15, 7], "texture": "#wall"}
+			}
+		},
+		{
+			"from": [11, 16, 5],
+			"to": [12, 16, 12],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 5]},
+			"faces": {
+				"up": {"uv": [13, 0, 14, 7], "texture": "#wall"}
+			}
+		},
+		{
+			"from": [4, 16, 4],
+			"to": [12, 16, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, -3]},
+			"faces": {
+				"up": {"uv": [4, 1, 12, 2], "texture": "#wall"}
+			}
+		}
+	]
+}

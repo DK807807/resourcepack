@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_log_horizontal",
+  "textures": {
+    "end": "minecraft:block/spruce_log_top",
+    "side": "minecraft:block/spruce_log"
+  }
+}

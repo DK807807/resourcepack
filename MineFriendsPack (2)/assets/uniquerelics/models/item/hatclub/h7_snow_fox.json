@@ -1,0 +1,6 @@
+{
+    "parent":  "uniquerelics:item/hatclub/h7_fox",
+    "textures":  {
+                     "fox":  "uniquerelics:item/hatclub/h7_snow_fox"
+                 }
+}

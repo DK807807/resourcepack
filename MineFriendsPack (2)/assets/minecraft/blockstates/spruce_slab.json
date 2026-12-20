@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/spruce/slab_model"
+    },
+    "type=double": {
+      "model": "minecraft:block/spruce/planks_model"
+    },
+    "type=top": {
+      "model": "minecraft:block/spruce/slab_top_model"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"model":{"type":"model","model":"serene_shrubbery:item/ia_auto/blue_hydrangea_icon"},"when":["gui","ground","fixed"]}],"fallback":{"type":"minecraft:model","model":"serene_shrubbery:block/blue_hydrangea"}}}

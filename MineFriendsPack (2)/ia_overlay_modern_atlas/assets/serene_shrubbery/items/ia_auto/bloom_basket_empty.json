@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"model":{"type":"model","model":"serene_shrubbery:item/ia_auto/bloom_basket_empty_icon"},"when":["gui","ground","fixed"]}],"fallback":{"type":"minecraft:model","model":"_iainternal:item_context/serene_shrubbery/block/bloom_basket"}}}

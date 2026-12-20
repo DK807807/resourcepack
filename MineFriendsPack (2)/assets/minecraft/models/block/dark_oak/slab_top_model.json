@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/template_wood/slab_top_model",
+	"textures": {
+		"top": "minecraft:block/dark_oak_planks"
+	}
+}

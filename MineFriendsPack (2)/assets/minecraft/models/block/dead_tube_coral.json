@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/tube_coral",
+  "textures": {
+    "cross": "minecraft:block/dead_tube_coral"
+  }
+}

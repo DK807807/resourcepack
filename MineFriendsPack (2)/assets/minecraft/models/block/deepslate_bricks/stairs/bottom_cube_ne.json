@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_bricks/stairs/bottom_cube_ne",
+	"textures": {
+		"all": "block/deepslate_bricks"
+	}
+}

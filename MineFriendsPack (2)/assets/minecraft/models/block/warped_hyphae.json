@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_hyphae",
+  "textures": {
+    "stem": "minecraft:block/warped_stem",
+	"stem_1": "minecraft:block/warped_stem_1"
+  }
+}

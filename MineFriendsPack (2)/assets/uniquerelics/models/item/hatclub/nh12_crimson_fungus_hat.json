@@ -1,0 +1,185 @@
+{
+    "credit":  "Made by Ricardo_OP_Art",
+    "texture_size":  [
+                         64,
+                         32
+                     ],
+    "textures":  {
+                     "hat":  "uniquerelics:item/hatclub/nh12_crimson_fungus_hat_hat",
+                     "particle":  "uniquerelics:item/hatclub/nh12_crimson_fungus_hat_hat"
+                 },
+    "elements":  [
+                     {
+                         "name":  "hat",
+                         "from":  [
+                                      1,
+                                      6,
+                                      1
+                                  ],
+                         "to":  [
+                                    15,
+                                    12,
+                                    15
+                                ],
+                         "rotation":  {
+                                          "angle":  22.5,
+                                          "axis":  "x",
+                                          "origin":  [
+                                                         8,
+                                                         6,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                3.5,
+                                                                7,
+                                                                7,
+                                                                10
+                                                            ],
+                                                     "texture":  "#hat"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               7,
+                                                               3.5,
+                                                               10
+                                                           ],
+                                                    "texture":  "#hat"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                10.5,
+                                                                7,
+                                                                14,
+                                                                10
+                                                            ],
+                                                     "texture":  "#hat"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               7,
+                                                               7,
+                                                               10.5,
+                                                               10
+                                                           ],
+                                                    "texture":  "#hat"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             7,
+                                                             7,
+                                                             3.5,
+                                                             0
+                                                         ],
+                                                  "texture":  "#hat"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               10.5,
+                                                               0,
+                                                               7,
+                                                               7
+                                                           ],
+                                                    "texture":  "#hat"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "hat",
+                         "from":  [
+                                      3,
+                                      4,
+                                      2
+                                  ],
+                         "to":  [
+                                    5,
+                                    6,
+                                    4
+                                ],
+                         "shade":  false,
+                         "light_emission":  15,
+                         "rotation":  {
+                                          "angle":  22.5,
+                                          "axis":  "x",
+                                          "origin":  [
+                                                         8,
+                                                         6,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0.5,
+                                                                1,
+                                                                1,
+                                                                2
+                                                            ],
+                                                     "texture":  "#hat"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               1,
+                                                               0.5,
+                                                               2
+                                                           ],
+                                                    "texture":  "#hat"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                1.5,
+                                                                1,
+                                                                2,
+                                                                2
+                                                            ],
+                                                     "texture":  "#hat"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1,
+                                                               1,
+                                                               1.5,
+                                                               2
+                                                           ],
+                                                    "texture":  "#hat"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             1,
+                                                             1,
+                                                             0.5,
+                                                             0
+                                                         ],
+                                                  "texture":  "#hat"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               1.5,
+                                                               0,
+                                                               1,
+                                                               1
+                                                           ],
+                                                    "texture":  "#hat"
+                                                }
+                                   }
+                     }
+                 ],
+    "display":  {
+                    "head":  {
+                                 "translation":  [
+                                                     0,
+                                                     5.25,
+                                                     0
+                                                 ],
+                                 "scale":  [
+                                               1.6,
+                                               1.7,
+                                               1.7
+                                           ]
+                             }
+                }
+}

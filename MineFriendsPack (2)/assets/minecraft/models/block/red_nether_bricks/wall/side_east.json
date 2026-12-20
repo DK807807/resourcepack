@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/nether_bricks/wall/side_east",
+	"textures": {
+		"wall": "block/red_nether_bricks"
+	}
+}

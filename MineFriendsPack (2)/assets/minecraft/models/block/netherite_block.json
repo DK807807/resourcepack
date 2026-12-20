@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cube_framed",
+	"textures": {
+		"all": "minecraft:block/netherite_block"
+	}
+}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"_minecraft:item/arrow","particle":"#layer0"},"overrides":[{"predicate":{"custom_model_data":10000},"model":"twinkymobs:item/ia_auto/freeze_arrow"},{"predicate":{"custom_model_data":10001},"model":"item/arrow"}]}

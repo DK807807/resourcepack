@@ -1,0 +1,22 @@
+{
+  "music.aphex_track_1":{"sounds":[{"name":"uniquerelics:records/aphex_track_1","stream":true}]},
+  "music.aphex_track_2":{"sounds":[{"name":"uniquerelics:records/aphex_track_2","stream":true}]},
+  "music.aphex_track_3":{"sounds":[{"name":"uniquerelics:records/aphex_track_3","stream":true}]},
+  "music.aphex_track_4":{"sounds":[{"name":"uniquerelics:records/aphex_track_4","stream":true}]},
+  "music.christmas_track_1":{"sounds":[{"name":"uniquerelics:records/christmas_track_1","stream":true}]},
+  "music.christmas_track_2":{"sounds":[{"name":"uniquerelics:records/christmas_track_2","stream":true}]},
+  "music.christmas_track_3":{"sounds":[{"name":"uniquerelics:records/christmas_track_3","stream":true}]},
+  "music.christmas_track_4":{"sounds":[{"name":"uniquerelics:records/christmas_track_4","stream":true}]},
+  "music.oneheart_track_1":{"sounds":[{"name":"uniquerelics:records/oneheart_track_1","stream":true}]},
+  "music.oneheart_track_2":{"sounds":[{"name":"uniquerelics:records/oneheart_track_2","stream":true}]},
+  "music.oneheart_track_3":{"sounds":[{"name":"uniquerelics:records/oneheart_track_3","stream":true}]},
+  "music.oneheart_track_4":{"sounds":[{"name":"uniquerelics:records/oneheart_track_4","stream":true}]},
+  "music.stardew_track_1":{"sounds":[{"name":"uniquerelics:records/stardew_track_1","stream":true}]},
+  "music.stardew_track_2":{"sounds":[{"name":"uniquerelics:records/stardew_track_2","stream":true}]},
+  "music.stardew_track_3":{"sounds":[{"name":"uniquerelics:records/stardew_track_3","stream":true}]},
+  "music.stardew_track_4":{"sounds":[{"name":"uniquerelics:records/stardew_track_4","stream":true}]},
+  "music.undertale_track_1":{"sounds":[{"name":"uniquerelics:records/undertale_track_1","stream":true}]},
+  "music.undertale_track_2":{"sounds":[{"name":"uniquerelics:records/undertale_track_2","stream":true}]},
+  "music.undertale_track_3":{"sounds":[{"name":"uniquerelics:records/undertale_track_3","stream":true}]},
+  "music.undertale_track_4":{"sounds":[{"name":"uniquerelics:records/undertale_track_4","stream":true}]}
+}

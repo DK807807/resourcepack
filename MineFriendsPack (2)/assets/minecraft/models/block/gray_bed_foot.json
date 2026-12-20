@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/red_bed_foot",
+  "textures": {
+    "0": "block/gray_bed_foot",
+    "particle": "block/gray_bed_foot"
+  }
+}

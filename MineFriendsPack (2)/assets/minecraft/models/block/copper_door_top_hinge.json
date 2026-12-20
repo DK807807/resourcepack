@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_copper_door_top_hinge",
+  "textures": {
+    "texture": "minecraft:block/copper_door_top"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/pale_oak/slab_model"
+    },
+    "type=double": {
+      "model": "minecraft:block/pale_oak/planks_model"
+    },
+    "type=top": {
+      "model": "minecraft:block/pale_oak/slab_top_model"
+    }
+  }
+}

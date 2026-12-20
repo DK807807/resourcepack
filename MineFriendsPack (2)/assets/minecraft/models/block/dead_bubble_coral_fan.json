@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/bubble_coral_fan",
+  "textures": {
+    "fan": "minecraft:block/dead_bubble_coral_fan"
+  }
+}

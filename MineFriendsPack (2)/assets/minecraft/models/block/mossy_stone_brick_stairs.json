@@ -1,0 +1,6 @@
+{
+	"parent": "block/stone_brick_stairs",
+	"textures": {
+		"top": "block/mossy_stone_bricks"
+	}
+}

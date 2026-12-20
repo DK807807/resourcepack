@@ -1,0 +1,56 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "minecraft:block/door_bottom_rh",
+	"textures": {
+		"bottom": "block/crimson_door_bottom",
+		"particle": "block/crimson_door_top"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [2, 16, 16],
+			"faces": {
+				"north": {"uv": [14, 0, 16, 16], "texture": "#bottom", "cullface": "north"},
+				"south": {"uv": [0, 0, 2, 16], "texture": "#bottom", "cullface": "south"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#bottom", "cullface": "west"},
+				"down": {"uv": [0, 14, 16, 16], "rotation": 90, "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"from": [2, 0, 0],
+			"to": [3, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0, 0]},
+			"faces": {
+				"north": {"uv": [15, 0, 16, 16], "texture": "#bottom", "cullface": "north"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#bottom"},
+				"south": {"uv": [0, 0, 1, 16], "texture": "#bottom", "cullface": "south"},
+				"down": {"uv": [0, 15, 16, 16], "rotation": 90, "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"from": [-0.25, 15, 2],
+			"to": [0, 16, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 15, 2]},
+			"faces": {
+				"north": {"uv": [13, 0, 14, 1], "texture": "#bottom", "cullface": "west"},
+				"south": {"uv": [11, 0, 12, 1], "texture": "#bottom", "cullface": "west"},
+				"west": {"uv": [14, 0, 11, 1], "texture": "#bottom", "cullface": "west"},
+				"up": {"uv": [14, 1, 11, 0], "rotation": 90, "texture": "#bottom", "cullface": "west"},
+				"down": {"uv": [11, 1, 14, 0], "rotation": 90, "texture": "#bottom", "cullface": "west"}
+			}
+		},
+		{
+			"from": [3, 15, 2],
+			"to": [3.25, 16, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2.25, 15, 2]},
+			"faces": {
+				"north": {"uv": [13, 0, 14, 1], "texture": "#bottom"},
+				"east": {"uv": [11, 0, 14, 1], "texture": "#bottom"},
+				"south": {"uv": [11, 0, 12, 1], "texture": "#bottom"},
+				"up": {"uv": [14, 0, 11, 1], "rotation": 90, "texture": "#bottom"},
+				"down": {"uv": [11, 0, 14, 1], "rotation": 90, "texture": "#bottom"}
+			}
+		}
+	]
+}

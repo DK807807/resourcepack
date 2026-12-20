@@ -1,0 +1,61 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"ambientocclusion": false,
+	"textures": {
+		"flowerbed": "block/pink_petals",
+		"stem": "block/pink_petals_stem",
+		"particle": "#flowerbed"
+	},
+	"elements": [
+		{
+			"from": [1, 1, 10],
+			"to": [8, 1.5, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0.5, 11]},
+			"faces": {
+				"north": {"uv": [8, 10, 1, 11], "texture": "#flowerbed"},
+				"east": {"uv": [7, 10, 8, 13], "rotation": 90, "texture": "#flowerbed"},
+				"south": {"uv": [1, 12, 8, 13], "texture": "#flowerbed"},
+				"west": {"uv": [1, 13, 2, 10], "rotation": 90, "texture": "#flowerbed"},
+				"up": {"uv": [1, 10, 8, 13], "texture": "#flowerbed"},
+				"down": {"uv": [8, 13, 1, 10], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [3, 1, 13],
+			"to": [6, 1.5, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0.5, 12]},
+			"faces": {
+				"east": {"uv": [5, 13, 6, 15], "rotation": 90, "texture": "#flowerbed"},
+				"south": {"uv": [3, 14, 6, 15], "texture": "#flowerbed"},
+				"west": {"uv": [3, 15, 4, 13], "rotation": 90, "texture": "#flowerbed"},
+				"up": {"uv": [3, 13, 6, 15], "texture": "#flowerbed"},
+				"down": {"uv": [6, 15, 3, 13], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [3, 1, 8],
+			"to": [6, 1.5, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0.5, 8]},
+			"faces": {
+				"north": {"uv": [6, 8, 3, 9], "texture": "#flowerbed"},
+				"east": {"uv": [5, 8, 6, 10], "rotation": 90, "texture": "#flowerbed"},
+				"west": {"uv": [3, 10, 4, 8], "rotation": 90, "texture": "#flowerbed"},
+				"up": {"uv": [3, 8, 6, 10], "texture": "#flowerbed"},
+				"down": {"uv": [6, 10, 3, 8], "texture": "#flowerbed"}
+			}
+		},
+		{
+			"from": [3.9, 0, 11.4],
+			"to": [4.6, 1, 12.1],
+			"rotation": {"angle": 45, "axis": "y", "origin": [4.25, 1.5, 11.75]},
+			"faces": {
+				"north": {"uv": [0, 6, 1, 7], "texture": "#stem", "tintindex": 1},
+				"east": {"uv": [0, 6, 1, 7], "texture": "#stem", "tintindex": 1},
+				"south": {"uv": [0, 6, 1, 7], "texture": "#stem", "tintindex": 1},
+				"west": {"uv": [0, 6, 1, 7], "texture": "#stem", "tintindex": 1},
+				"down": {"uv": [0, 6, 1, 7], "texture": "#stem", "cullface": "down", "tintindex": 1}
+			}
+		}
+	]
+}

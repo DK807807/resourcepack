@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/nether_bricks/slab_model",
+	"textures": {
+		"top": "block/red_nether_bricks"
+	}
+}

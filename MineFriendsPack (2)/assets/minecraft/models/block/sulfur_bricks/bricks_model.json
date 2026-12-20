@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_bricks/bricks_model",
+	"textures": {
+		"all": "block/sulfur_bricks"
+	}
+}

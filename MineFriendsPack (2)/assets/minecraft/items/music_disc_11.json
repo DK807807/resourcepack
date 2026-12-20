@@ -1,0 +1,32 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {"threshold":2001,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_aphex_track_1"}},
+      {"threshold":2002,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_aphex_track_2"}},
+      {"threshold":2003,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_aphex_track_3"}},
+      {"threshold":2004,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_aphex_track_4"}},
+      {"threshold":2005,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_christmas_track_1"}},
+      {"threshold":2006,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_christmas_track_2"}},
+      {"threshold":2007,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_christmas_track_3"}},
+      {"threshold":2008,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_christmas_track_4"}},
+      {"threshold":2009,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_oneheart_track_1"}},
+      {"threshold":2010,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_oneheart_track_2"}},
+      {"threshold":2011,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_oneheart_track_3"}},
+      {"threshold":2012,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_oneheart_track_4"}},
+      {"threshold":2013,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_stardew_track_1"}},
+      {"threshold":2014,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_stardew_track_2"}},
+      {"threshold":2015,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_stardew_track_3"}},
+      {"threshold":2016,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_stardew_track_4"}},
+      {"threshold":2017,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_undertale_track_1"}},
+      {"threshold":2018,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_undertale_track_2"}},
+      {"threshold":2019,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_undertale_track_3"}},
+      {"threshold":2020,"model":{"type":"minecraft:model","model":"uniquerelics:item/disc_undertale_track_4"}}
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/music_disc_11"
+    }
+  }
+}

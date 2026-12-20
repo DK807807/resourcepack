@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_hyphae",
+  "textures": {
+    "stem": "minecraft:block/crimson_stem",
+	"stem_1": "minecraft:block/crimson_stem_1"
+  }
+}

@@ -1,0 +1,133 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "minecraft:block/pointed_dripstone",
+	"textures": {
+		"1": "block/dripstone_block",
+		"particle": "block/dripstone_block",
+		"cross": "block/pointed_dripstone_up_middle"
+	},
+	"elements": [
+		{
+			"from": [2, 14, 2],
+			"to": [14, 16, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 16, 0]},
+			"faces": {
+				"north": {"uv": [2, 0, 14, 2], "texture": "#cross"},
+				"east": {"uv": [14, 0, 2, 2], "texture": "#cross"},
+				"south": {"uv": [2, 0, 14, 2], "texture": "#cross"},
+				"west": {"uv": [14, 0, 2, 2], "texture": "#cross"},
+				"up": {"uv": [4, 12, 16, 0], "texture": "#1"}
+			}
+		},
+		{
+			"from": [2, 0, 2],
+			"to": [14, 4, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 16, 0]},
+			"faces": {
+				"north": {"uv": [2, 12, 14, 16], "texture": "#cross"},
+				"east": {"uv": [14, 12, 2, 16], "texture": "#cross"},
+				"south": {"uv": [2, 12, 14, 16], "texture": "#cross"},
+				"west": {"uv": [14, 12, 2, 16], "texture": "#cross"},
+				"down": {"uv": [0, 12, 12, 0], "texture": "#1"}
+			}
+		},
+		{
+			"from": [2, 11, 2],
+			"to": [13, 14, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 16, 0]},
+			"faces": {
+				"north": {"uv": [3, 2, 14, 5], "texture": "#cross"},
+				"east": {"uv": [14, 2, 3, 5], "texture": "#cross"},
+				"south": {"uv": [3, 2, 14, 5], "texture": "#cross"},
+				"west": {"uv": [14, 2, 3, 5], "texture": "#cross"}
+			}
+		},
+		{
+			"from": [2, 7, 2],
+			"to": [14, 11, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 16, 0]},
+			"faces": {
+				"north": {"uv": [2, 5, 14, 9], "texture": "#cross"},
+				"east": {"uv": [14, 5, 2, 9], "texture": "#cross"},
+				"south": {"uv": [2, 5, 14, 9], "texture": "#cross"},
+				"west": {"uv": [14, 5, 2, 9], "texture": "#cross"}
+			}
+		},
+		{
+			"from": [3, 4, 3],
+			"to": [14, 7, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 16, 0]},
+			"faces": {
+				"north": {"uv": [2, 9, 13, 12], "texture": "#cross"},
+				"east": {"uv": [13, 9, 2, 12], "texture": "#cross"},
+				"south": {"uv": [2, 9, 13, 12], "texture": "#cross"},
+				"west": {"uv": [13, 9, 2, 12], "texture": "#cross"}
+			}
+		},
+		{
+			"from": [13, 14, 2],
+			"to": [14, 14, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [13, 12, 1]},
+			"faces": {
+				"down": {"uv": [13, 1, 2, 2], "rotation": 90, "texture": "#cross"}
+			}
+		},
+		{
+			"from": [2, 14, 13],
+			"to": [14, 14, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 12, -1]},
+			"faces": {
+				"down": {"uv": [2, 1, 14, 2], "texture": "#cross"}
+			}
+		},
+		{
+			"from": [3, 4, 2],
+			"to": [14, 4, 3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 2, -12]},
+			"faces": {
+				"up": {"uv": [13, 12, 2, 13], "texture": "#cross"}
+			}
+		},
+		{
+			"from": [2, 4, 2],
+			"to": [3, 4, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 2, 1]},
+			"faces": {
+				"up": {"uv": [14, 12, 2, 13], "rotation": 90, "texture": "#cross"}
+			}
+		},
+		{
+			"from": [2, 7, 3],
+			"to": [3, 7, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 5, 1]},
+			"faces": {
+				"down": {"uv": [2, 8, 13, 9], "rotation": 90, "texture": "#cross"}
+			}
+		},
+		{
+			"from": [13, 11, 2],
+			"to": [14, 11, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [13, 9, 0]},
+			"faces": {
+				"up": {"uv": [2, 5, 13, 6], "rotation": 90, "texture": "#cross"}
+			}
+		},
+		{
+			"from": [2, 11, 13],
+			"to": [14, 11, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 9, -1]},
+			"faces": {
+				"up": {"uv": [2, 5, 14, 6], "texture": "#cross"}
+			}
+		},
+		{
+			"from": [2, 7, 2],
+			"to": [14, 7, 3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 5, -12]},
+			"faces": {
+				"down": {"uv": [14, 8, 2, 9], "texture": "#cross"}
+			}
+		}
+	]
+}

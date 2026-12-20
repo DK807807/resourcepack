@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/bubble_coral",
+  "textures": {
+    "cross": "minecraft:block/dead_bubble_coral"
+  }
+}

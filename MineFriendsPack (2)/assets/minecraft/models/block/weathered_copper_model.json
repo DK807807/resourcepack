@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/copper_block_model",
+  "textures": {
+    "all": "minecraft:block/weathered_copper"
+  }
+}

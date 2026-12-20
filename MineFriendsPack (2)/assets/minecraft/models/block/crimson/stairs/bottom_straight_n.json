@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/template_wood/stairs/bottom_straight_n",
+	"textures": {
+		"top": "minecraft:block/crimson_planks"
+	}
+}

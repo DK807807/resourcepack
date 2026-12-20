@@ -1,0 +1,7 @@
+{
+    "parent":  "uniquerelics:item/hatclub/h7_squid",
+    "textures":  {
+                     "squid":  "uniquerelics:item/hatclub/h7_squid",
+                     "particle":  "#squid"
+                 }
+}

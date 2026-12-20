@@ -1,0 +1,28 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "block/block",
+	"textures": {
+		"particle": "#particle",
+		"all": "#all"
+	},
+	"elements": [
+		{
+			"from": [0, 4, 13],
+			"to": [16, 12, 13],
+			"faces": {
+				"north": {"uv": [8, 8, 16, 12], "texture": "#all"}
+			}
+		},
+		{
+			"from": [0, 4, 12],
+			"to": [1, 12, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 4, 11]},
+			"faces": {
+				"north": {"uv": [15.5, 8, 16, 12], "texture": "#all"},
+				"east": {"uv": [15.5, 8, 16, 12], "texture": "#all"},
+				"west": {"uv": [15.5, 8, 16, 12], "texture": "#all", "cullface": "west"}
+			}
+		}
+	]
+}

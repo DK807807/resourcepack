@@ -1,0 +1,58 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "block/block",
+	"textures": {
+		"particle": "#particle",
+		"all": "#all"
+	},
+	"elements": [
+		{
+			"from": [0, 4, 13],
+			"to": [16, 12, 13],
+			"faces": {
+				"north": {"uv": [0, 2, 8, 6], "texture": "#all"}
+			}
+		},
+		{
+			"from": [15, 4, 12],
+			"to": [16, 12, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [14, 4, 11]},
+			"faces": {
+				"north": {"uv": [0, 2, 0.5, 6], "texture": "#all"},
+				"east": {"uv": [0, 2, 0.5, 6], "texture": "#all", "cullface": "east"},
+				"west": {"uv": [0, 2, 0.5, 6], "texture": "#all"}
+			}
+		},
+		{
+			"from": [10, 4, 12],
+			"to": [11, 12, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [9, 4, 11]},
+			"faces": {
+				"north": {"uv": [2.5, 2, 3, 6], "texture": "#all"},
+				"east": {"uv": [2.5, 2, 3, 6], "texture": "#all"},
+				"west": {"uv": [2.5, 2, 3, 6], "texture": "#all"}
+			}
+		},
+		{
+			"from": [5, 4, 12],
+			"to": [6, 12, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 4, 11]},
+			"faces": {
+				"north": {"uv": [5, 2, 5.5, 6], "texture": "#all"},
+				"east": {"uv": [5, 2, 5.5, 6], "texture": "#all"},
+				"west": {"uv": [5, 2, 5.5, 6], "texture": "#all"}
+			}
+		},
+		{
+			"from": [0, 4, 12],
+			"to": [1, 12, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 4, 11]},
+			"faces": {
+				"north": {"uv": [7.5, 2, 8, 6], "texture": "#all"},
+				"east": {"uv": [7.5, 2, 8, 6], "texture": "#all"},
+				"west": {"uv": [7.5, 2, 8, 6], "texture": "#all", "cullface": "west"}
+			}
+		}
+	]
+}

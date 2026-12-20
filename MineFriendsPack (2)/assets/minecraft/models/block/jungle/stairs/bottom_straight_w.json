@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/template_wood/stairs/bottom_straight_w",
+	"textures": {
+		"top": "minecraft:block/jungle_planks"
+	}
+}

@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"minecraft:item/mushroom_stew","particle":"#layer0"},"overrides":[{"predicate":{"custom_model_data":10000},"model":"twinkymobs:item/ia_auto/shark_stew"},{"predicate":{"custom_model_data":10001},"model":"item/mushroom_stew"}]}

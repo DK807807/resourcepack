@@ -1,0 +1,81 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "minecraft:block/door_bottom",
+	"textures": {
+		"bottom": "block/birch_door_bottom",
+		"particle": "block/birch_door_top"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [2, 11, 16],
+			"faces": {
+				"north": {"uv": [2, 5, 0, 16], "texture": "#bottom", "cullface": "north"},
+				"south": {"uv": [16, 5, 14, 16], "texture": "#bottom", "cullface": "south"},
+				"west": {"uv": [0, 5, 16, 16], "texture": "#bottom", "cullface": "west"},
+				"up": {"uv": [0, 5, 16, 6], "rotation": 90, "texture": "#bottom", "cullface": "west"},
+				"down": {"uv": [16, 14, 0, 16], "rotation": 90, "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"from": [0, 11, 0],
+			"to": [2, 16, 2],
+			"faces": {
+				"north": {"uv": [2, 0, 0, 5], "texture": "#bottom", "cullface": "north"},
+				"south": {"uv": [2, 0, 0, 5], "texture": "#bottom", "cullface": "west"},
+				"west": {"uv": [0, 0, 2, 5], "texture": "#bottom", "cullface": "west"}
+			}
+		},
+		{
+			"from": [0.5, 11, 2],
+			"to": [2.5, 16, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 0]},
+			"faces": {
+				"east": {"uv": [14, 0, 2, 5], "texture": "#bottom", "cullface": "west"},
+				"west": {"uv": [2, 0, 14, 5], "texture": "#bottom", "cullface": "west"}
+			}
+		},
+		{
+			"from": [0, 11, 14],
+			"to": [2, 16, 16],
+			"faces": {
+				"north": {"uv": [16, 0, 14, 5], "texture": "#bottom", "cullface": "west"},
+				"south": {"uv": [16, 0, 14, 5], "texture": "#bottom", "cullface": "south"},
+				"west": {"uv": [14, 0, 16, 5], "texture": "#bottom", "cullface": "west"}
+			}
+		},
+		{
+			"from": [2, 0, 0],
+			"to": [3, 11, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0, 0]},
+			"faces": {
+				"north": {"uv": [0, 5, 1, 16], "texture": "#bottom", "cullface": "north"},
+				"east": {"uv": [16, 5, 0, 16], "texture": "#bottom"},
+				"south": {"uv": [15, 5, 16, 16], "texture": "#bottom", "cullface": "south"},
+				"up": {"uv": [0, 5, 16, 6], "rotation": 90, "texture": "#bottom"},
+				"down": {"uv": [16, 15, 0, 16], "rotation": 90, "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"from": [2, 11, 0],
+			"to": [3, 16, 2],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0, 0]},
+			"faces": {
+				"north": {"uv": [0, 0, 1, 5], "texture": "#bottom", "cullface": "north"},
+				"east": {"uv": [2, 0, 0, 5], "texture": "#bottom"},
+				"south": {"uv": [1, 0, 2, 5], "texture": "#bottom"}
+			}
+		},
+		{
+			"from": [2, 11, 14],
+			"to": [3, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0, 0]},
+			"faces": {
+				"north": {"uv": [14, 0, 15, 5], "texture": "#bottom"},
+				"east": {"uv": [16, 0, 14, 5], "texture": "#bottom"},
+				"south": {"uv": [15, 0, 16, 5], "texture": "#bottom", "cullface": "south"}
+			}
+		}
+	]
+}

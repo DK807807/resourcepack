@@ -1,0 +1,20 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "minecraft:block/template_chiseled_bookshelf_slot_top_right",
+	"textures": {
+		"1": "block/chiseled_bookshelf_occupied",
+		"particle": "block/chiseled_bookshelf_occupied"
+	},
+	"elements": [
+		{
+			"from": [1, 9, 0.5],
+			"to": [5, 15, 2],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 13, 0.5]},
+			"faces": {
+				"north": {"uv": [11, 1, 15, 7], "texture": "#1", "cullface": "north"},
+				"east": {"uv": [11, 1, 12, 7], "texture": "#1", "cullface": "north"}
+			}
+		}
+	]
+}

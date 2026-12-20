@@ -1,0 +1,18 @@
+{
+	"format_version": "1.21.6",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "minecraft:block/cube_bottom_top",
+	"textures": {
+		"top": "block/respawn_anchor_top"
+	},
+	"elements": [
+		{
+			"from": [2, 14.5, 2],
+			"to": [14, 14.5, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 14.5, 2]},
+			"faces": {
+				"up": {"uv": [3, 3, 13, 13], "texture": "#top", "cullface": "up"}
+			}
+		}
+	]
+}

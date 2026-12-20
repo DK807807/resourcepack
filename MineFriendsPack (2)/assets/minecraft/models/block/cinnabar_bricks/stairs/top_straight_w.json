@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_bricks/stairs/top_straight_w",
+	"textures": {
+		"all": "block/cinnabar_bricks"
+	}
+}

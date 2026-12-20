@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/bricks/wall/side_south",
+	"textures": {
+		"wall": "block/resin_bricks"
+	}
+}

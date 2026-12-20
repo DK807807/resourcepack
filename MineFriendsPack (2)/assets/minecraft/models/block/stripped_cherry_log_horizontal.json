@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_log",
+  "textures": {
+    "end": "minecraft:block/stripped_cherry_log_top",
+    "side": "minecraft:block/stripped_cherry_log"
+  }
+}

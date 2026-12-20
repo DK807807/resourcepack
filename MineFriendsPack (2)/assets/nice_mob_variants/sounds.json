@@ -1,0 +1,50 @@
+{
+      "entity.rooster.crowing": {
+        "sounds": [
+            "nice_mob_variants:entity/rooster/rooster_1",
+            "nice_mob_variants:entity/rooster/rooster_2",
+            "nice_mob_variants:entity/rooster/rooster_3"
+        ]
+      },
+      "entity.pigeon.cooing": {
+        "sounds": [
+            "nice_mob_variants:entity/pigeon/pigeon_1",
+            "nice_mob_variants:entity/pigeon/pigeon_2"
+        ]
+      },
+      "entity.duck.quacking": {
+        "sounds": [
+            "nice_mob_variants:entity/duck/duck_1",
+            "nice_mob_variants:entity/duck/duck_2"
+        ]
+      },
+      "entity.goose.honking": {
+        "sounds": [
+            "nice_mob_variants:entity/goose/goose_1",
+            "nice_mob_variants:entity/goose/goose_2"
+        ]
+      },
+      "entity.ostrich.grunting": {
+        "sounds": [
+            "nice_mob_variants:entity/ostrich/ostrich_1"
+        ]
+      },
+      "entity.flamingo.honking": {
+        "sounds": [
+            "nice_mob_variants:entity/flamingo/flamingo_1",
+            "nice_mob_variants:entity/flamingo/flamingo_2"
+        ]
+      },
+      "entity.penguin.braying": {
+        "sounds": [
+            "nice_mob_variants:entity/penguin/penguin_1",
+            "nice_mob_variants:entity/penguin/penguin_2"
+        ]
+      },
+      "entity.turkey.gobbling": {
+        "sounds": [
+            "nice_mob_variants:entity/turkey/turkey_1",
+            "nice_mob_variants:entity/turkey/turkey_2"
+        ]
+      }
+}

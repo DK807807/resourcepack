@@ -1,0 +1,1124 @@
+{
+    "credit":  "Made by Haxorzist - Made with Blockbench",
+    "texture_size":  [
+                         64,
+                         32
+                     ],
+    "textures":  {
+                     "0":  "uniquerelics:item/hatclub/nh10_dread_admirals_hat_3d_0",
+                     "particle":  "uniquerelics:item/hatclub/nh10_dread_admirals_hat_3d_0"
+                 },
+    "elements":  [
+                     {
+                         "name":  "core",
+                         "from":  [
+                                      4,
+                                      8,
+                                      4
+                                  ],
+                         "to":  [
+                                    12,
+                                    12,
+                                    12
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                2,
+                                                                4,
+                                                                4,
+                                                                5.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               4,
+                                                               2,
+                                                               5.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                6,
+                                                                4,
+                                                                8,
+                                                                5.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               4,
+                                                               4,
+                                                               6,
+                                                               5.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             2,
+                                                             0,
+                                                             4,
+                                                             4
+                                                         ],
+                                                  "texture":  "#0"
+                                              }
+                                   }
+                     },
+                     {
+                         "name":  "bottom",
+                         "from":  [
+                                      -1,
+                                      8,
+                                      3
+                                  ],
+                         "to":  [
+                                    17,
+                                    8,
+                                    13
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "up":  {
+                                                  "uv":  [
+                                                             0.75,
+                                                             6,
+                                                             5.25,
+                                                             11
+                                                         ],
+                                                  "texture":  "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0.75,
+                                                               6,
+                                                               5.25,
+                                                               11
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "deco",
+                         "from":  [
+                                      3,
+                                      7.5,
+                                      2.75
+                                  ],
+                         "to":  [
+                                    9,
+                                    21.5,
+                                    2.75
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         0,
+                                                         8,
+                                                         0
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                10.75,
+                                                                1.5,
+                                                                12.25,
+                                                                8.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                12.25,
+                                                                1.5,
+                                                                10.75,
+                                                                8.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "deco2",
+                         "from":  [
+                                      3,
+                                      16.5,
+                                      2.75
+                                  ],
+                         "to":  [
+                                    3,
+                                    21.5,
+                                    6.75
+                                ],
+                         "rotation":  {
+                                          "angle":  -22.5,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         3,
+                                                         8,
+                                                         2.75
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               13.25,
+                                                               1.5,
+                                                               12.25,
+                                                               4
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               12.25,
+                                                               1.5,
+                                                               13.25,
+                                                               4
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "main",
+                         "from":  [
+                                      3,
+                                      8,
+                                      3
+                                  ],
+                         "to":  [
+                                    13,
+                                    14,
+                                    3
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                6.75,
+                                                                7.5,
+                                                                9.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                9.25,
+                                                                7.5,
+                                                                6.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_mr_1",
+                         "from":  [
+                                      1,
+                                      8,
+                                      4
+                                  ],
+                         "to":  [
+                                    3,
+                                    11,
+                                    4
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                9.25,
+                                                                9,
+                                                                9.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                9.75,
+                                                                9,
+                                                                9.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_mr_2",
+                         "from":  [
+                                      3,
+                                      8,
+                                      3
+                                  ],
+                         "to":  [
+                                    3,
+                                    11,
+                                    4
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               6.5,
+                                                               9,
+                                                               6.75,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               9.25,
+                                                               9,
+                                                               9.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "side_sr_1",
+                         "from":  [
+                                      -1,
+                                      8,
+                                      6
+                                  ],
+                         "to":  [
+                                    1,
+                                    9,
+                                    6
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                9.75,
+                                                                10,
+                                                                10.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                10.25,
+                                                                10,
+                                                                9.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_sr_2",
+                         "from":  [
+                                      1,
+                                      8,
+                                      4
+                                  ],
+                         "to":  [
+                                    1,
+                                    10,
+                                    6
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               10,
+                                                               9.5,
+                                                               9.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               9.5,
+                                                               9.5,
+                                                               10,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "side_ml_2",
+                         "from":  [
+                                      13,
+                                      8,
+                                      4
+                                  ],
+                         "to":  [
+                                    15,
+                                    11,
+                                    4
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         24,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                6.25,
+                                                                9,
+                                                                6.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                6.75,
+                                                                9,
+                                                                6.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_ml_3",
+                         "from":  [
+                                      13,
+                                      8,
+                                      3
+                                  ],
+                         "to":  [
+                                    13,
+                                    11,
+                                    4
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         24,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               6.75,
+                                                               9,
+                                                               6.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               6.75,
+                                                               9,
+                                                               6.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "side_sl_2",
+                         "from":  [
+                                      15,
+                                      8,
+                                      6
+                                  ],
+                         "to":  [
+                                    17,
+                                    9,
+                                    6
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         24,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                5.75,
+                                                                10,
+                                                                6.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                6.25,
+                                                                10,
+                                                                5.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_sl_3",
+                         "from":  [
+                                      15,
+                                      8,
+                                      4
+                                  ],
+                         "to":  [
+                                    15,
+                                    10,
+                                    6
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         24,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               6,
+                                                               9.5,
+                                                               6.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               6.5,
+                                                               9.5,
+                                                               6,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "main",
+                         "from":  [
+                                      3,
+                                      8,
+                                      13
+                                  ],
+                         "to":  [
+                                    13,
+                                    14,
+                                    13
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                9.25,
+                                                                7.5,
+                                                                6.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                6.75,
+                                                                7.5,
+                                                                9.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_mr_2",
+                         "from":  [
+                                      13,
+                                      8,
+                                      12
+                                  ],
+                         "to":  [
+                                    15,
+                                    11,
+                                    12
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                9.75,
+                                                                9,
+                                                                9.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                9.25,
+                                                                9,
+                                                                9.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_mr_3",
+                         "from":  [
+                                      13,
+                                      8,
+                                      12
+                                  ],
+                         "to":  [
+                                    13,
+                                    11,
+                                    13
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               9.25,
+                                                               9,
+                                                               9.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               6.5,
+                                                               9,
+                                                               6.75,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "side_sr_2",
+                         "from":  [
+                                      15,
+                                      8,
+                                      10
+                                  ],
+                         "to":  [
+                                    17,
+                                    9,
+                                    10
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                10.25,
+                                                                10,
+                                                                9.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                9.75,
+                                                                10,
+                                                                10.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_sr_3",
+                         "from":  [
+                                      15,
+                                      8,
+                                      10
+                                  ],
+                         "to":  [
+                                    15,
+                                    10,
+                                    12
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               9.5,
+                                                               9.5,
+                                                               10,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               10,
+                                                               9.5,
+                                                               9.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "side_ml_3",
+                         "from":  [
+                                      1,
+                                      8,
+                                      12
+                                  ],
+                         "to":  [
+                                    3,
+                                    11,
+                                    12
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         -8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                6.75,
+                                                                9,
+                                                                6.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                6.25,
+                                                                9,
+                                                                6.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_ml_4",
+                         "from":  [
+                                      3,
+                                      8,
+                                      12
+                                  ],
+                         "to":  [
+                                    3,
+                                    11,
+                                    13
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         -8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               6.75,
+                                                               9,
+                                                               6.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               6.75,
+                                                               9,
+                                                               6.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "side_sl_3",
+                         "from":  [
+                                      -1,
+                                      8,
+                                      10
+                                  ],
+                         "to":  [
+                                    1,
+                                    9,
+                                    10
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         -8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                6.25,
+                                                                10,
+                                                                5.75,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                5.75,
+                                                                10,
+                                                                6.25,
+                                                                10.5
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "side_sl_4",
+                         "from":  [
+                                      1,
+                                      8,
+                                      10
+                                  ],
+                         "to":  [
+                                    1,
+                                    10,
+                                    12
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         -8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               6.5,
+                                                               9.5,
+                                                               6,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               6,
+                                                               9.5,
+                                                               6.5,
+                                                               10.5
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     }
+                 ],
+    "display":  {
+                    "thirdperson_righthand":  {
+                                                  "rotation":  [
+                                                                   45,
+                                                                   45,
+                                                                   0
+                                                               ],
+                                                  "translation":  [
+                                                                      0,
+                                                                      1.5,
+                                                                      -1.5
+                                                                  ],
+                                                  "scale":  [
+                                                                0.5,
+                                                                0.5,
+                                                                0.5
+                                                            ]
+                                              },
+                    "thirdperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  45,
+                                                                  45,
+                                                                  0
+                                                              ],
+                                                 "translation":  [
+                                                                     0,
+                                                                     1.5,
+                                                                     -1.5
+                                                                 ],
+                                                 "scale":  [
+                                                               0.5,
+                                                               0.5,
+                                                               0.5
+                                                           ]
+                                             },
+                    "firstperson_righthand":  {
+                                                  "translation":  [
+                                                                      0,
+                                                                      -4,
+                                                                      0
+                                                                  ]
+                                              },
+                    "firstperson_lefthand":  {
+                                                 "translation":  [
+                                                                     0,
+                                                                     -4,
+                                                                     0
+                                                                 ]
+                                             },
+                    "ground":  {
+                                   "translation":  [
+                                                       0,
+                                                       1,
+                                                       0
+                                                   ],
+                                   "scale":  [
+                                                 0.5,
+                                                 0.5,
+                                                 0.5
+                                             ]
+                               },
+                    "gui":  {
+                                "rotation":  [
+                                                 30,
+                                                 -135,
+                                                 0
+                                             ],
+                                "translation":  [
+                                                    0,
+                                                    -4,
+                                                    0
+                                                ]
+                            },
+                    "head":  {
+                                 "translation":  [
+                                                     0,
+                                                     1,
+                                                     0
+                                                 ],
+                                 "scale":  [
+                                               1.81,
+                                               1.81,
+                                               1.81
+                                           ]
+                             },
+                    "fixed":  {
+                                  "rotation":  [
+                                                   -90,
+                                                   0,
+                                                   0
+                                               ],
+                                  "translation":  [
+                                                      0,
+                                                      0,
+                                                      -1
+                                                  ],
+                                  "scale":  [
+                                                2,
+                                                2,
+                                                2
+                                            ]
+                              }
+                },
+    "groups":  [
+                   0,
+                   1,
+                   {
+                       "name":  "deco",
+                       "origin":  [
+                                      3,
+                                      8,
+                                      2.75
+                                  ],
+                       "color":  0,
+                       "children":  [
+                                        2,
+                                        3
+                                    ]
+                   },
+                   {
+                       "name":  "front",
+                       "origin":  [
+                                      16,
+                                      8,
+                                      0
+                                  ],
+                       "color":  0,
+                       "children":  [
+                                        4,
+                                        5,
+                                        6,
+                                        7,
+                                        8,
+                                        9,
+                                        10,
+                                        11,
+                                        12
+                                    ]
+                   },
+                   {
+                       "name":  "back",
+                       "origin":  [
+                                      24,
+                                      8,
+                                      8
+                                  ],
+                       "color":  0,
+                       "children":  [
+                                        13,
+                                        14,
+                                        15,
+                                        16,
+                                        17,
+                                        18,
+                                        19,
+                                        20,
+                                        21
+                                    ]
+                   }
+               ]
+}

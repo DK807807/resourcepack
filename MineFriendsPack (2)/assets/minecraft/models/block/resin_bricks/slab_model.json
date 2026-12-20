@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/bricks/slab_model",
+	"textures": {
+		"top": "block/resin_bricks"
+	}
+}

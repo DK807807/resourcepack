@@ -1,0 +1,7 @@
+{
+	"parent": "minecraft:block/sculk_catalyst",
+	"textures": {
+		"side": "block/sculk_catalyst_side_bloom",
+		"top": "block/sculk_catalyst_top_bloom"
+	}
+}

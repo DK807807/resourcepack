@@ -1,0 +1,114 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "minecraft:block/template_wall_side",
+	"textures": {
+		"wall": "block/bricks"
+	},
+	"elements": [
+		{
+			"from": [8, 14, 8.5],
+			"to": [11, 14.4, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 6, 12.5]},
+			"faces": {
+				"north": {"uv": [11, 8, 8, 9], "texture": "#wall"},
+				"east": {"uv": [10, 8, 11, 10.5], "rotation": 90, "texture": "#wall"},
+				"south": {"uv": [11, 10, 8, 11], "rotation": 180, "texture": "#wall"},
+				"west": {"uv": [8, 8, 9, 10.5], "rotation": 270, "texture": "#wall"},
+				"up": {"uv": [8, 8, 11, 10.5], "texture": "#wall"}
+			}
+		},
+		{
+			"from": [12, 14, 8.5],
+			"to": [16, 14.4, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 6, 12.5]},
+			"faces": {
+				"north": {"uv": [16, 8, 12, 9], "texture": "#wall"},
+				"east": {"uv": [15, 8, 16, 10.5], "rotation": 90, "texture": "#wall"},
+				"south": {"uv": [16, 10, 12, 11], "rotation": 180, "texture": "#wall"},
+				"west": {"uv": [12, 8, 13, 10.5], "rotation": 270, "texture": "#wall"},
+				"up": {"uv": [12, 8, 16, 10.5], "texture": "#wall"}
+			}
+		},
+		{
+			"from": [8, 14, 5],
+			"to": [15, 14.4, 7.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 6, 12.5]},
+			"faces": {
+				"north": {"uv": [15, 4, 8, 5], "texture": "#wall"},
+				"east": {"uv": [14, 4.5, 15, 7], "rotation": 90, "texture": "#wall"},
+				"south": {"uv": [15, 6, 8, 7], "rotation": 180, "texture": "#wall"},
+				"west": {"uv": [8, 4.5, 9, 7], "rotation": 270, "texture": "#wall"},
+				"up": {"uv": [8, 4.5, 15, 7], "texture": "#wall"}
+			}
+		},
+		{
+			"from": [8, 14, 5],
+			"to": [16, 14, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 13, 5]},
+			"faces": {
+				"up": {"uv": [8, 4.5, 16, 10.5], "texture": "#wall"}
+			}
+		},
+		{
+			"from": [8, -0.4, 5],
+			"to": [11, 0, 7.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, -8.4, 9]},
+			"faces": {
+				"north": {"uv": [11, 10, 8, 11], "texture": "#wall", "cullface": "down"},
+				"east": {"uv": [10, 10.5, 11, 8], "rotation": 90, "texture": "#wall", "cullface": "down"},
+				"south": {"uv": [11, 8, 8, 9], "rotation": 180, "texture": "#wall", "cullface": "down"},
+				"west": {"uv": [8, 10.5, 9, 8], "rotation": 270, "texture": "#wall", "cullface": "down"},
+				"down": {"uv": [8, 8, 11, 10.5], "texture": "#wall", "cullface": "down"}
+			}
+		},
+		{
+			"from": [12, -0.4, 5],
+			"to": [16, 0, 7.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, -8.4, 9]},
+			"faces": {
+				"north": {"uv": [16, 10, 12, 11], "texture": "#wall", "cullface": "down"},
+				"east": {"uv": [15, 10.5, 16, 8], "rotation": 90, "texture": "#wall", "cullface": "down"},
+				"south": {"uv": [16, 8, 12, 9], "rotation": 180, "texture": "#wall", "cullface": "down"},
+				"west": {"uv": [12, 10.5, 13, 8], "rotation": 270, "texture": "#wall", "cullface": "down"},
+				"down": {"uv": [12, 8, 16, 10.5], "texture": "#wall", "cullface": "down"}
+			}
+		},
+		{
+			"from": [8, -0.4, 8.5],
+			"to": [15, 0, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, -8.4, 16]},
+			"faces": {
+				"north": {"uv": [15, 6, 8, 7], "texture": "#wall", "cullface": "down"},
+				"east": {"uv": [14, 7, 15, 4.5], "rotation": 90, "texture": "#wall", "cullface": "down"},
+				"south": {"uv": [15, 4, 8, 5], "rotation": 180, "texture": "#wall", "cullface": "down"},
+				"west": {"uv": [8, 7, 9, 4.5], "rotation": 270, "texture": "#wall", "cullface": "down"},
+				"down": {"uv": [8, 4.5, 15, 7], "texture": "#wall", "cullface": "down"}
+			}
+		},
+		{
+			"from": [8, 0, 5],
+			"to": [16, 0, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, -1, 5]},
+			"faces": {
+				"down": {"uv": [8, 4.5, 16, 10.5], "texture": "#wall", "cullface": "down"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "up",
+			"origin": [0.5, 13, -1],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		},
+		{
+			"name": "bottom",
+			"origin": [0.5, 13, -1],
+			"scope": 0,
+			"color": 0,
+			"children": [4, 5, 6, 7]
+		}
+	]
+}

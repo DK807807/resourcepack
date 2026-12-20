@@ -1,0 +1,894 @@
+{
+    "credit":  "Made by Haxorzist - Made with Blockbench",
+    "texture_size":  [
+                         64,
+                         32
+                     ],
+    "textures":  {
+                     "0":  "uniquerelics:item/hatclub/nh10_knights_pledge_3d_0",
+                     "particle":  "uniquerelics:item/hatclub/nh10_knights_pledge_3d_0"
+                 },
+    "elements":  [
+                     {
+                         "name":  "i_north",
+                         "from":  [
+                                      4,
+                                      4,
+                                      4
+                                  ],
+                         "to":  [
+                                    12,
+                                    12,
+                                    12
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                2,
+                                                                4,
+                                                                4,
+                                                                8
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               4,
+                                                               2,
+                                                               8
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                6,
+                                                                4,
+                                                                8,
+                                                                8
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               4,
+                                                               4,
+                                                               6,
+                                                               8
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             2,
+                                                             0,
+                                                             4,
+                                                             4
+                                                         ],
+                                                  "rotation":  180,
+                                                  "texture":  "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               4,
+                                                               0,
+                                                               6,
+                                                               4
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "o_north",
+                         "from":  [
+                                      3.5,
+                                      3.5,
+                                      3.5
+                                  ],
+                         "to":  [
+                                    12.5,
+                                    12.5,
+                                    3.5
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                10,
+                                                                4,
+                                                                12,
+                                                                8
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                12,
+                                                                4,
+                                                                10,
+                                                                8
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "o_east",
+                         "from":  [
+                                      12.5,
+                                      3.5,
+                                      3.5
+                                  ],
+                         "to":  [
+                                    12.5,
+                                    12.5,
+                                    12.5
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               8,
+                                                               4,
+                                                               10,
+                                                               8
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               10,
+                                                               4,
+                                                               8,
+                                                               8
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "o_south",
+                         "from":  [
+                                      3.5,
+                                      3.5,
+                                      12.5
+                                  ],
+                         "to":  [
+                                    12.5,
+                                    12.5,
+                                    12.5
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                16,
+                                                                4,
+                                                                14,
+                                                                8
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "south":  {
+                                                     "uv":  [
+                                                                14,
+                                                                4,
+                                                                16,
+                                                                8
+                                                            ],
+                                                     "texture":  "#0"
+                                                 }
+                                   }
+                     },
+                     {
+                         "name":  "o_west",
+                         "from":  [
+                                      3.5,
+                                      3.5,
+                                      3.5
+                                  ],
+                         "to":  [
+                                    3.5,
+                                    12.5,
+                                    12.5
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "east":  {
+                                                    "uv":  [
+                                                               14,
+                                                               4,
+                                                               12,
+                                                               8
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "west":  {
+                                                    "uv":  [
+                                                               12,
+                                                               4,
+                                                               14,
+                                                               8
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "o_up",
+                         "from":  [
+                                      3.5,
+                                      12.5,
+                                      3.5
+                                  ],
+                         "to":  [
+                                    12.5,
+                                    12.5,
+                                    12.5
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8.5
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "up":  {
+                                                  "uv":  [
+                                                             10,
+                                                             0,
+                                                             12,
+                                                             4
+                                                         ],
+                                                  "rotation":  180,
+                                                  "texture":  "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               12,
+                                                               0,
+                                                               10,
+                                                               4
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "o_down",
+                         "from":  [
+                                      3.5,
+                                      3.5,
+                                      3.5
+                                  ],
+                         "to":  [
+                                    12.5,
+                                    3.5,
+                                    12.5
+                                ],
+                         "rotation":  {
+                                          "angle":  0,
+                                          "axis":  "y",
+                                          "origin":  [
+                                                         8,
+                                                         8,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "up":  {
+                                                  "uv":  [
+                                                             14,
+                                                             0,
+                                                             12,
+                                                             4
+                                                         ],
+                                                  "rotation":  180,
+                                                  "texture":  "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               12,
+                                                               0,
+                                                               14,
+                                                               4
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "green1",
+                         "from":  [
+                                      8,
+                                      12.5,
+                                      4.5
+                                  ],
+                         "to":  [
+                                    8,
+                                    16.5,
+                                    7.5
+                                ],
+                         "rotation":  {
+                                          "angle":  -45,
+                                          "axis":  "z",
+                                          "origin":  [
+                                                         8,
+                                                         12.5,
+                                                         7
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                3.5
+                                                            ],
+                                                     "texture": "#0"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               2,
+                                                               14,
+                                                               1.25,
+                                                               16
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                3.5
+                                                            ],
+                                                     "texture": "#0"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1.25,
+                                                               14,
+                                                               2,
+                                                               16
+                                                           ],
+                                                    "texture":  "#0"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             0,
+                                                             2.5
+                                                         ],
+                                                  "texture": "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0,
+                                                               2.5
+                                                           ],
+                                                    "texture": "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "green2",
+                         "from":  [
+                                      12,
+                                      8.5,
+                                      3.5
+                                  ],
+                         "to":  [
+                                    12,
+                                    12.5,
+                                    6.5
+                                ],
+                         "rotation":  {
+                                          "angle":  45,
+                                          "axis":  "z",
+                                          "origin":  [
+                                                         8,
+                                                         12.5,
+                                                         7
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                3.5
+                                                            ],
+                                                     "texture": "#0"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               2,
+                                                               12,
+                                                               1.25,
+                                                               14
+                                                           ],
+                                                    "rotation":  180,
+                                                    "texture":  "#0"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                3.5
+                                                            ],
+                                                     "texture": "#0"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               1.25,
+                                                               12,
+                                                               2,
+                                                               14
+                                                           ],
+                                                    "rotation":  180,
+                                                    "texture":  "#0"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             0,
+                                                             2.5
+                                                         ],
+                                                  "texture": "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0,
+                                                               2.5
+                                                           ],
+                                                    "texture": "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "violet1",
+                         "from":  [
+                                      4.5,
+                                      12.5,
+                                      8
+                                  ],
+                         "to":  [
+                                    8.5,
+                                    21.5,
+                                    8
+                                ],
+                         "rotation":  {
+                                          "angle":  22.5,
+                                          "axis":  "x",
+                                          "origin":  [
+                                                         8,
+                                                         12.5,
+                                                         8
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                3,
+                                                                11.5,
+                                                                4,
+                                                                16
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0,
+                                                               3.5
+                                                           ],
+                                                    "texture": "#0"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                4,
+                                                                11.5,
+                                                                3,
+                                                                16
+                                                            ],
+                                                     "texture":  "#0"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0,
+                                                               3.5
+                                                           ],
+                                                    "texture": "#0"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             0,
+                                                             1.5
+                                                         ],
+                                                  "rotation":  270,
+                                                  "texture": "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0,
+                                                               1.5
+                                                           ],
+                                                    "rotation":  90,
+                                                    "texture": "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "red1",
+                         "from":  [
+                                      3.5,
+                                      12.5,
+                                      8.5
+                                  ],
+                         "to":  [
+                                    8.5,
+                                    12.5,
+                                    14.5
+                                ],
+                         "rotation":  {
+                                          "angle":  -22.5,
+                                          "axis":  "x",
+                                          "origin":  [
+                                                         8,
+                                                         12.5,
+                                                         8.5
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                2.5
+                                                            ],
+                                                     "rotation":  270,
+                                                     "texture": "#0"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0,
+                                                               3.5
+                                                           ],
+                                                    "rotation":  270,
+                                                    "texture": "#0"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                2.5
+                                                            ],
+                                                     "rotation":  270,
+                                                     "texture": "#0"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0,
+                                                               3.5
+                                                           ],
+                                                    "rotation":  90,
+                                                    "texture": "#0"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             4.75,
+                                                             13,
+                                                             6,
+                                                             16
+                                                         ],
+                                                  "rotation":  180,
+                                                  "texture":  "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               6,
+                                                               13,
+                                                               4.75,
+                                                               16
+                                                           ],
+                                                    "texture":  "#0"
+                                                }
+                                   }
+                     },
+                     {
+                         "name":  "red2",
+                         "from":  [
+                                      3.5,
+                                      8.5,
+                                      10.5
+                                  ],
+                         "to":  [
+                                    3.5,
+                                    12.5,
+                                    14.5
+                                ],
+                         "rotation":  {
+                                          "angle":  -22.5,
+                                          "axis":  "x",
+                                          "origin":  [
+                                                         8,
+                                                         12.5,
+                                                         8.5
+                                                     ]
+                                      },
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                2.5
+                                                            ],
+                                                     "rotation":  180,
+                                                     "texture": "#0"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               7,
+                                                               13,
+                                                               6,
+                                                               15
+                                                           ],
+                                                    "rotation":  270,
+                                                    "texture":  "#0"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                0,
+                                                                2.5
+                                                            ],
+                                                     "texture": "#0"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               6,
+                                                               13,
+                                                               7,
+                                                               15
+                                                           ],
+                                                    "rotation":  90,
+                                                    "texture":  "#0"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             0,
+                                                             3.5
+                                                         ],
+                                                  "rotation":  180,
+                                                  "texture": "#0"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               0,
+                                                               3.5
+                                                           ],
+                                                    "texture": "#0"
+                                                }
+                                   }
+                     }
+                 ],
+    "display":  {
+                    "thirdperson_righthand":  {
+                                                  "rotation":  [
+                                                                   45,
+                                                                   45,
+                                                                   0
+                                                               ],
+                                                  "translation":  [
+                                                                      0,
+                                                                      1.5,
+                                                                      -1.5
+                                                                  ],
+                                                  "scale":  [
+                                                                0.5,
+                                                                0.5,
+                                                                0.5
+                                                            ]
+                                              },
+                    "thirdperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  45,
+                                                                  45,
+                                                                  0
+                                                              ],
+                                                 "translation":  [
+                                                                     0,
+                                                                     1.5,
+                                                                     -1.5
+                                                                 ],
+                                                 "scale":  [
+                                                               0.5,
+                                                               0.5,
+                                                               0.5
+                                                           ]
+                                             },
+                    "firstperson_righthand":  {
+                                                  "translation":  [
+                                                                      0,
+                                                                      -4,
+                                                                      0
+                                                                  ]
+                                              },
+                    "firstperson_lefthand":  {
+                                                 "translation":  [
+                                                                     0,
+                                                                     -4,
+                                                                     0
+                                                                 ]
+                                             },
+                    "ground":  {
+                                   "translation":  [
+                                                       0,
+                                                       1,
+                                                       0
+                                                   ],
+                                   "scale":  [
+                                                 0.5,
+                                                 0.5,
+                                                 0.5
+                                             ]
+                               },
+                    "gui":  {
+                                "rotation":  [
+                                                 30,
+                                                 -135,
+                                                 0
+                                             ],
+                                "translation":  [
+                                                    0,
+                                                    -1,
+                                                    0
+                                                ]
+                            },
+                    "head":  {
+                                 "scale":  [
+                                               1.9,
+                                               1.9,
+                                               1.9
+                                           ]
+                             },
+                    "fixed":  {
+                                  "rotation":  [
+                                                   -90,
+                                                   0,
+                                                   0
+                                               ],
+                                  "translation":  [
+                                                      0,
+                                                      0,
+                                                      -8
+                                                  ],
+                                  "scale":  [
+                                                2,
+                                                2,
+                                                2
+                                            ]
+                              }
+                },
+    "groups":  [
+                   {
+                       "name":  "inner_layer",
+                       "origin":  [
+                                      0,
+                                      0,
+                                      0
+                                  ],
+                       "color":  0,
+                       "children":  [
+                                        0
+                                    ]
+                   },
+                   {
+                       "name":  "outer_layer",
+                       "origin":  [
+                                      0,
+                                      0,
+                                      0
+                                  ],
+                       "color":  0,
+                       "children":  [
+                                        1,
+                                        2,
+                                        3,
+                                        4,
+                                        5,
+                                        6
+                                    ]
+                   },
+                   {
+                       "name":  "feathers",
+                       "origin":  [
+                                      8,
+                                      8,
+                                      8
+                                  ],
+                       "color":  0,
+                       "children":  [
+                                        7,
+                                        8,
+                                        9,
+                                        10,
+                                        11
+                                    ]
+                   }
+               ]
+}

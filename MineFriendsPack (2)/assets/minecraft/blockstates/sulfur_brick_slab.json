@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/sulfur_bricks/slab_model"
+    },
+    "type=double": {
+      "model": "minecraft:block/sulfur_bricks/bricks_model"
+    },
+    "type=top": {
+      "model": "minecraft:block/sulfur_bricks/slab_top_model"
+    }
+  }
+}

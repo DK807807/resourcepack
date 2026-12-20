@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/horn_coral_fan",
+  "textures": {
+    "fan": "minecraft:block/dead_horn_coral_fan"
+  }
+}

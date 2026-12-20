@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_powered_rail_raised_ne",
+  "textures": {
+    "powered_rail": "minecraft:block/powered_rail",
+    "activator_rail": "minecraft:block/activator_rail"
+  }
+}

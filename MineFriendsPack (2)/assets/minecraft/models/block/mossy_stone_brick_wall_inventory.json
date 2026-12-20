@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/stone_brick_wall_inventory",
+	"textures": {
+		"wall": "block/mossy_stone_bricks"
+	}
+}

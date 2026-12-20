@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/polished_blackstone_bricks/slab_model"
+    },
+    "type=double": {
+      "model": "minecraft:block/polished_blackstone_bricks/bricks_model"
+    },
+    "type=top": {
+      "model": "minecraft:block/polished_blackstone_bricks/slab_top_model"
+    }
+  }
+}

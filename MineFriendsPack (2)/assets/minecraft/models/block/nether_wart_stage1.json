@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop13",
+  "textures": {
+    "crop": "minecraft:block/nether_wart_stage1"
+  }
+}

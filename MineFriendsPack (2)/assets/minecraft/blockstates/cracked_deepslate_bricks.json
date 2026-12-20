@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "minecraft:block/deepslate_bricks/cracked_model"
+    }
+  }
+}

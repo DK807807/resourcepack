@@ -1,0 +1,35 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made by SkeletonKingIII",
+	"parent": "minecraft:block/pressure_plate_down",
+	"textures": {
+		"texture": "block/gold_block"
+	},
+	"elements": [
+		{
+			"from": [1, 0, 1],
+			"to": [15, 0.5, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
+			"faces": {
+				"north": {"uv": [15, 1, 1, 2], "texture": "#texture"},
+				"east": {"uv": [14, 1, 15, 15], "rotation": 90, "texture": "#texture"},
+				"south": {"uv": [1, 14, 15, 15], "texture": "#texture"},
+				"west": {"uv": [1, 15, 2, 1], "rotation": 90, "texture": "#texture"},
+				"up": {"uv": [1, 1, 15, 15], "texture": "#texture"},
+				"down": {"uv": [1, 15, 15, 1], "texture": "#texture", "cullface": "down"}
+			}
+		},
+		{
+			"from": [2, 0, 2],
+			"to": [14, 0.7, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 0, 1]},
+			"faces": {
+				"north": {"uv": [14, 2, 2, 3], "texture": "#texture"},
+				"east": {"uv": [13, 2, 14, 14], "rotation": 90, "texture": "#texture"},
+				"south": {"uv": [2, 13, 14, 14], "texture": "#texture"},
+				"west": {"uv": [2, 14, 3, 2], "rotation": 90, "texture": "#texture"},
+				"up": {"uv": [2, 2, 14, 14], "texture": "#texture"}
+			}
+		}
+	]
+}

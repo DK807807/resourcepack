@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minecraft:block/acacia/slab_model"
+    },
+    "type=double": {
+      "model": "minecraft:block/acacia/planks_model"
+    },
+    "type=top": {
+      "model": "minecraft:block/acacia/slab_top_model"
+    }
+  }
+}

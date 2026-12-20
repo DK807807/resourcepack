@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/template_wood/slab_model",
+	"textures": {
+		"top": "minecraft:block/poplar_planks"
+	}
+}
